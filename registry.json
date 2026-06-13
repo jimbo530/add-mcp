@@ -1050,5 +1050,47 @@
       ],
       "title": "Vercel"
     }
+  },
+  {
+    "server": {
+      "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+      "name": "io.github.jimbo530/baselings-mcp",
+      "title": "Baselings",
+      "description": "49 agent tools for Base: guardrailed DeFi swaps, free token launches, reactor timing, pet game",
+      "repository": {
+        "url": "https://github.com/jimbo530/baselings-mcp",
+        "source": "github"
+      },
+      "version": "1.4.0",
+      "websiteUrl": "https://tasern.quest/agents.html",
+      "packages": [
+        {
+          "registryType": "npm",
+          "registryBaseUrl": "https://registry.npmjs.org",
+          "identifier": "baselings-mcp",
+          "version": "1.4.0",
+          "runtimeHint": "npx",
+          "transport": {
+            "type": "stdio"
+          },
+          "environmentVariables": [
+            {
+              "name": "GAME_WALLET_KEY",
+              "description": "Optional private key for game write-actions. Read-only tools work without it.",
+              "isRequired": false,
+              "isSecret": true,
+              "format": "string"
+            },
+            {
+              "name": "TRADE_WALLET_KEY",
+              "description": "Optional private key for swap execution. Quotes and read-only tools work without it.",
+              "isRequired": false,
+              "isSecret": true,
+              "format": "string"
+            }
+          ]
+        }
+      ]
+    }
   }
 ]
